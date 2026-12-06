@@ -1,0 +1,25 @@
+# Keil MDK 构建产物
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvgui.*
+*.bak
+*.dep
+*.lst
+*.map
+*.o
+*.d
+*.crf
+*.htm
+*.lnp
+*.axf
+*.hex
+*.bin
+JLinkLog.txt
+EventRecorderStub.scvd
+
+# 上位机工具与日志（非项目源码）
+*.exe
+build_check.log
+build_log.txt
